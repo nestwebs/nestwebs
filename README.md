@@ -7,15 +7,7 @@
   </a>
 </p>
 
-<p align="center">
-  <a href="https://wa.me/919440774405?text=Hi%2C%20I%20need%20a%20website%20for%20my%20business."><img src="assets/button-whatsapp.png" alt="Chat on WhatsApp" height="44"></a>
-  &nbsp;
-  <a href="https://nestwebs.com"><img src="assets/button-website.png" alt="Visit nestwebs.com" height="44"></a>
-  &nbsp;
-  <a href="https://nestwebs.com/work/"><img src="assets/button-work.png" alt="See our work" height="44"></a>
-</p>
-
-## Hi, we're NestWebs 👋
+## Hi, we're NestWebs
 
 We're a website and application development company in Bangalore. We design and build custom websites, apps and online stores for startups, local businesses and growing brands across India and around the world.
 
@@ -56,15 +48,13 @@ One team handles the whole job, from the first idea to launch and the support th
 3. **Design and build.** We send daily updates so you can see progress.
 4. **Launch and support.** We go live, train you and stay with you afterwards.
 
-## What we build with
-
-![Next.js](https://img.shields.io/badge/Next.js-2B0B8C?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-2B0B8C?style=for-the-badge&logo=react&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-2B0B8C?style=for-the-badge&logo=typescript&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-2B0B8C?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-2B0B8C?style=for-the-badge&logo=supabase&logoColor=white)
-![Contentful](https://img.shields.io/badge/Contentful-2B0B8C?style=for-the-badge&logo=contentful&logoColor=white)
-![WordPress](https://img.shields.io/badge/WordPress-2B0B8C?style=for-the-badge&logo=wordpress&logoColor=white)
+<p>
+  <a href="https://wa.me/919440774405?text=Hi%2C%20I%20need%20a%20website%20for%20my%20business."><img src="assets/button-whatsapp.png" alt="Chat on WhatsApp" height="44"></a>
+  &nbsp;
+  <a href="https://nestwebs.com"><img src="assets/button-website.png" alt="Visit nestwebs.com" height="44"></a>
+  &nbsp;
+  <a href="https://nestwebs.com/work/"><img src="assets/button-work.png" alt="See our work" height="44"></a>
+</p>
 
 ## Start your project
 
@@ -73,4 +63,3 @@ Business websites start from **₹14,999**. [See the packages](https://nestwebs.
 - **WhatsApp:** [+91 94407 74405](https://wa.me/919440774405?text=Hi%2C%20I%20need%20a%20website%20for%20my%20business.)
 - **Email:** [hi@nestwebs.com](mailto:hi@nestwebs.com)
 - **Website:** [nestwebs.com](https://nestwebs.com)
-- **Location:** Bangalore, Karnataka, India
